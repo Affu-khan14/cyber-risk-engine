@@ -1,0 +1,7 @@
+1. Simulation Layer
+2. Attack Injection Layer
+3. Feature Engineering Layer
+4. Offline Model Training
+5. Model Serialization
+6. FastAPI Risk Inference API
+7. Minimal Dashboard (React or simple frontend)
